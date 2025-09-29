@@ -1,0 +1,15 @@
+p{
+    font-family: roboto, arial;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+body{
+    margin: 0px;
+    padding-top: 55px;
+    padding-left: 70px;
+    background-color: rgb(249, 249, 249);
+    box-sizing: border-box;
+}
+* {
+    box-sizing: inherit;
+}
